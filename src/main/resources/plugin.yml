@@ -1,0 +1,65 @@
+name: System
+version: ${project.version}
+main: de.michel.system.Main
+api-version: 1.19
+authors: [ Michel13xx ]
+depend: [PlaceholderAPI]
+
+
+
+
+commands:
+  gamemode:
+  fly:
+    description: Fliegen ein/aus
+    usage: /fly [Spielername]
+  heal:
+    description: Heile dich
+    usage: /heal
+  night:
+  day:
+    description:
+      Setzt die Zeit auf Tag
+    aliases: [tag]
+  Tag:
+    description:
+      Setzt die Zeit auf Tag
+  gm:
+  System:
+  Color:
+  Feed:
+  give:
+  Food:
+  Essen:
+  Tell:
+  msg:
+  enderchest:
+  ec:
+  spenden:
+  unterstützung:
+  dc:
+  Dynmap-link:
+  Webkarte:
+  discord:
+  Serverinfo:
+  Server-info:
+  kopf:
+  setspawn:
+    description: set the local spawnpoint
+  spawn:
+    description: Tp you to the local spawnpoint
+  invsee:
+    description: Inventories of other Players look
+  weather:
+    description: change the weather
+  Tphere:
+  Getpos:
+  warp:
+    description: warp command
+    aliases : [warps, delwarp, setwarp]
+  tp:
+    description: Tp you to a player
+  color:
+  commandspy:
+    aliases: [ spy ]
+
